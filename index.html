@@ -58,11 +58,11 @@
       "@type": "ItemList",
       "numberOfItems": 5,
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Cars Coloring Pages",       "url": "https://hoodexo.github.io/colo/generated-pages/cars.html",       "image": "https://hoodexo.github.io/colo/images/cars.webp" },
-        { "@type": "ListItem", "position": 2, "name": "Dinosaurs Coloring Pages",  "url": "https://hoodexo.github.io/colo/generated-pages/dinosaurs.html",  "image": "https://hoodexo.github.io/colo/images/dinosaurs.webp" },
-        { "@type": "ListItem", "position": 3, "name": "Tanks Coloring Pages",      "url": "https://hoodexo.github.io/colo/generated-pages/tanks.html",      "image": "https://hoodexo.github.io/colo/images/tanks.webp" },
-        { "@type": "ListItem", "position": 4, "name": "Motorcycles Coloring Pages","url": "https://hoodexo.github.io/colo/generated-pages/motorcycles.html","image": "https://hoodexo.github.io/colo/images/motorcycles.webp" },
-        { "@type": "ListItem", "position": 5, "name": "Airplanes Coloring Pages",  "url": "https://hoodexo.github.io/colo/generated-pages/airplanes.html",  "image": "https://hoodexo.github.io/colo/images/airplanes.webp" }
+        { "@type": "ListItem", "position": 1, "name": "Cars Coloring Pages",       "url": "https://hoodexo.github.io/colo/pages/cars.html",       "image": "https://hoodexo.github.io/colo/images/cars.webp" },
+        { "@type": "ListItem", "position": 2, "name": "Dinosaurs Coloring Pages",  "url": "https://hoodexo.github.io/colo/pages/dinosaurs.html",  "image": "https://hoodexo.github.io/colo/images/dinosaurs.webp" },
+        { "@type": "ListItem", "position": 3, "name": "Tanks Coloring Pages",      "url": "https://hoodexo.github.io/colo/pages/tanks.html",      "image": "https://hoodexo.github.io/colo/images/tanks.webp" },
+        { "@type": "ListItem", "position": 4, "name": "Motorcycles Coloring Pages","url": "https://hoodexo.github.io/colo/pages/motorcycles.html","image": "https://hoodexo.github.io/colo/images/motorcycles.webp" },
+        { "@type": "ListItem", "position": 5, "name": "Airplanes Coloring Pages",  "url": "https://hoodexo.github.io/colo/pages/airplanes.html",  "image": "https://hoodexo.github.io/colo/images/airplanes.webp" }
       ]
     }
   }
@@ -253,7 +253,7 @@
   <div class="groups-grid">
 
     <!-- 1) CARS -->
-    <a class="group-card" href="generated-pages/cars.html" data-group-id="cars" style="--c:#e53935">
+    <a class="group-card" href="pages/cars.html" data-group-id="cars" style="--c:#e53935">
       <div class="group-card-thumb">
         <span class="thumb-emoji" aria-hidden="true">🚗</span>
         <img src="images/cars.webp"
@@ -271,7 +271,7 @@
     </a>
 
     <!-- 2) DINOSAURS -->
-    <a class="group-card" href="generated-pages/dinosaurs.html" data-group-id="dinosaurs" style="--c:#43a047">
+    <a class="group-card" href="pages/dinosaurs.html" data-group-id="dinosaurs" style="--c:#43a047">
       <div class="group-card-thumb">
         <span class="thumb-emoji" aria-hidden="true">🦕</span>
         <img src="images/dinosaurs.webp"
@@ -289,7 +289,7 @@
     </a>
 
     <!-- 3) TANKS -->
-    <a class="group-card" href="generated-pages/tanks.html" data-group-id="tanks" style="--c:#546e7a">
+    <a class="group-card" href="pages/tanks.html" data-group-id="tanks" style="--c:#546e7a">
       <div class="group-card-thumb">
         <span class="thumb-emoji" aria-hidden="true">🛡️</span>
         <img src="images/tanks.webp"
@@ -307,7 +307,7 @@
     </a>
 
     <!-- 4) MOTORCYCLES -->
-    <a class="group-card" href="generated-pages/motorcycles.html" data-group-id="motorcycles" style="--c:#fb8c00">
+    <a class="group-card" href="pages/motorcycles.html" data-group-id="motorcycles" style="--c:#fb8c00">
       <div class="group-card-thumb">
         <span class="thumb-emoji" aria-hidden="true">🏍️</span>
         <img src="images/motorcycles.webp"
@@ -325,7 +325,7 @@
     </a>
 
     <!-- 5) AIRPLANES -->
-    <a class="group-card" href="generated-pages/airplanes.html" data-group-id="airplanes" style="--c:#1e88e5">
+    <a class="group-card" href="pages/airplanes.html" data-group-id="airplanes" style="--c:#1e88e5">
       <div class="group-card-thumb">
         <span class="thumb-emoji" aria-hidden="true">✈️</span>
         <img src="images/airplanes.webp"
@@ -413,7 +413,7 @@
     var desc = g.description || '';
     var count = g.drawings_count != null ? g.drawings_count : (g.items_count || null);
     var thumb = g.thumbnail || ('images/' + id + '.webp');
-    var href = 'generated-pages/' + id + '.html';
+    var href = 'pages/' + id + '.html';
 
     var card = document.createElement('a');
     card.className = 'group-card';
