@@ -10,6 +10,16 @@
     "drawings_count": 12
   },
   {
+    "id": "flower22222s",
+    "name": "Flowers Coloring Pa22222ges",
+    "icon": "🌸",
+    "color": "#d81b60",
+    "order": 7,
+    "description": "Roses, sunflowers, tulips, and daisies — flower coloring pages with bold outlines.",
+    "thumbnail": "images/flowers.webp",
+    "drawings_count": 8
+  }
+  {
     "id": "flowers",
     "name": "Flowers Coloring Pages",
     "icon": "🌸",
