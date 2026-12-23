@@ -1,0 +1,22 @@
+[
+  {
+    "id": "animals",
+    "name": "Animals Coloring Pages",
+    "icon": "🐶",
+    "color": "#fb8c00",
+    "order": 6,
+    "description": "Dogs, cats, lions, elephants, and more — free animal coloring pages for kids and adults.",
+    "thumbnail": "images/animals.webp",
+    "drawings_count": 12
+  },
+  {
+    "id": "flowers",
+    "name": "Flowers Coloring Pages",
+    "icon": "🌸",
+    "color": "#d81b60",
+    "order": 7,
+    "description": "Roses, sunflowers, tulips, and daisies — flower coloring pages with bold outlines.",
+    "thumbnail": "images/flowers.webp",
+    "drawings_count": 8
+  }
+]
